@@ -245,7 +245,7 @@ app_license = "mit"
 # ]
 
 # Automatically update python controller files with type annotations for this app.
-export_python_type_annotations = True
+export_python_type_annotations = False
 
 # Require all whitelisted methods to have type annotations
 require_type_annotated_api_methods = True
